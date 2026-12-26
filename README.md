@@ -18,8 +18,8 @@ ffmpeg and the font come with the project. Made on a Mac with Apple Silicon.
 
 The commands are the same on every system. On Windows, type them in PowerShell.
 
-    git clone https://github.com/Sxnjiq/formflux.git
-    cd formflux
+    git clone https://github.com/asnzodiac/Main.git
+    cd Main
     uv venv --python 3.12
     uv pip install -r requirements.txt
 
